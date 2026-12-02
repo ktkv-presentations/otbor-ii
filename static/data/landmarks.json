@@ -1,0 +1,93 @@
+[
+  {
+    "id": "omsk-fortress",
+    "title": "Омская крепость",
+    "category": "Историческое место",
+    "rating": 4.9,
+    "reviews": 214,
+    "description": "Историко-культурный комплекс на месте основания Омска. Сохранились здания XVIII–XIX веков, работает музей.",
+    "image": "photos/omsk-fortress-04.jpg",
+    "image_webp": "photos/webp/omsk-fortress-04.webp",
+    "card": "photos/cards/card-omsk-fortress.jpg",
+    "card_webp": "photos/cards/card-omsk-fortress.webp",
+    "thumb": "photos/thumbs/thumb-omsk-fortress-04.webp"
+  },
+  {
+    "id": "tarskie-gates",
+    "title": "Тарские ворота",
+    "category": "Памятник архитектуры",
+    "rating": 4.8,
+    "reviews": 176,
+    "description": "Единственные сохранившиеся ворота Омской крепости, восстановленные в 1991 году. Один из символов города.",
+    "image": "photos/tarskie-gates-01.jpg",
+    "image_webp": "photos/webp/tarskie-gates-01.webp",
+    "card": "photos/cards/card-tarskie-gates.jpg",
+    "card_webp": "photos/cards/card-tarskie-gates.webp",
+    "thumb": "photos/thumbs/thumb-tarskie-gates-01.webp"
+  },
+  {
+    "id": "ptichya-gavan",
+    "title": "Птичья гавань",
+    "category": "Природный объект",
+    "rating": 4.7,
+    "reviews": 128,
+    "description": "Природный парк в черте Омска на пути миграции птиц. Обустроены экологические тропы и наблюдательные площадки.",
+    "image": "photos/ptichya-gavan-02.jpg",
+    "image_webp": "photos/webp/ptichya-gavan-02.webp",
+    "card": "photos/cards/card-ptichya-gavan.jpg",
+    "card_webp": "photos/cards/card-ptichya-gavan.webp",
+    "thumb": "photos/thumbs/thumb-ptichya-gavan-02.webp"
+  },
+  {
+    "id": "vrubel-museum",
+    "title": "Музей имени М. А. Врубеля",
+    "category": "Музей",
+    "rating": 4.9,
+    "reviews": 301,
+    "description": "Один из крупнейших художественных музеев Сибири. В коллекции — произведения М. А. Врубеля и русских мастеров.",
+    "image": "photos/vrubel-museum-01.jpg",
+    "image_webp": "photos/webp/vrubel-museum-01.webp",
+    "card": "photos/cards/card-vrubel-museum.jpg",
+    "card_webp": "photos/cards/card-vrubel-museum.webp",
+    "thumb": "photos/thumbs/thumb-vrubel-museum-01.webp"
+  },
+  {
+    "id": "achair-monastery",
+    "title": "Ачаирский монастырь",
+    "category": "Религиозное сооружение",
+    "rating": 4.8,
+    "reviews": 159,
+    "description": "Действующий женский монастырь в селе Ачаир Омской области. Известен архитектурой и источником.",
+    "image": "photos/achair-monastery-01.jpg",
+    "image_webp": "photos/webp/achair-monastery-01.webp",
+    "card": "photos/cards/card-achair-monastery.jpg",
+    "card_webp": "photos/cards/card-achair-monastery.webp",
+    "thumb": "photos/thumbs/thumb-achair-monastery-01.webp"
+  },
+  {
+    "id": "uspensky-cathedral",
+    "title": "Успенский кафедральный собор",
+    "category": "Религиозное сооружение",
+    "rating": 4.8,
+    "reviews": 143,
+    "description": "Главный православный храм Омска, воссозданный в 2000-х годах на историческом месте.",
+    "image": "photos/uspensky-cathedral-01.jpg",
+    "image_webp": "photos/webp/uspensky-cathedral-01.webp",
+    "card": "photos/cards/card-uspensky-cathedral.jpg",
+    "card_webp": "photos/cards/card-uspensky-cathedral.webp",
+    "thumb": "photos/thumbs/thumb-uspensky-cathedral-01.webp"
+  },
+  {
+    "id": "omsk-drama-theatre",
+    "title": "Омский театр драмы",
+    "category": "Театр",
+    "rating": 4.7,
+    "reviews": 98,
+    "description": "Один из старейших театров Сибири, основанный в 1874 году. Здание театра — памятник архитектуры.",
+    "image": "photos/omsk-drama-theatre-01.jpg",
+    "image_webp": "photos/webp/omsk-drama-theatre-01.webp",
+    "card": "photos/cards/card-omsk-drama-theatre.jpg",
+    "card_webp": "photos/cards/card-omsk-drama-theatre.webp",
+    "thumb": "photos/thumbs/thumb-omsk-drama-theatre-01.webp"
+  }
+]

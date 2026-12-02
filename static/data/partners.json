@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Администрация города Омска",
+    "image": "partners/partner-omsk-administration.png",
+    "image_webp": "partners/partner-omsk-administration.webp"
+  },
+  {
+    "title": "Омский областной музей изобразительных искусств имени М. А. Врубеля",
+    "image": "partners/partner-vrubel-museum.jpg",
+    "image_webp": "partners/partner-vrubel-museum.webp"
+  },
+  {
+    "title": "Историко-культурный комплекс «Омская крепость»",
+    "image": "partners/partner-omsk-fortress.jpg",
+    "image_webp": "partners/partner-omsk-fortress.webp"
+  },
+  {
+    "title": "Омский государственный академический театр драмы",
+    "image": "partners/partner-omsk-drama-theatre.jpg",
+    "image_webp": "partners/partner-omsk-drama-theatre.webp"
+  }
+]

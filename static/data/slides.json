@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Омская крепость",
+    "description": "Место, с которого началась история Омска. Прогуляйтесь по старинным улицам крепости и узнайте, как строился город.",
+    "image": "photos/omsk-fortress-02.jpg",
+    "image_webp": "photos/webp/omsk-fortress-02.webp"
+  },
+  {
+    "title": "Тарские ворота",
+    "description": "Единственные сохранившиеся ворота Омской крепости и один из главных символов города.",
+    "image": "photos/tarskie-gates-01.jpg",
+    "image_webp": "photos/webp/tarskie-gates-01.webp"
+  },
+  {
+    "title": "Птичья гавань",
+    "description": "Природный парк в черте города, где можно наблюдать за птицами и отдыхать на экологических тропах.",
+    "image": "photos/ptichya-gavan-02.jpg",
+    "image_webp": "photos/webp/ptichya-gavan-02.webp"
+  }
+]
